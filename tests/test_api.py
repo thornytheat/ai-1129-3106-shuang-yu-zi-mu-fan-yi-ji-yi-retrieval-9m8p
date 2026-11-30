@@ -38,3 +38,17 @@ def test_evaluate_keeps_empty_truth_count():
     assert response.status_code==200
     assert response.json()['cases']==3
     assert response.json()['empty_truth']==1
+
+
+def test_retirement_endpoint_returns_safe_plan():
+    response=client.get('/api/v1/retirement?quota=5')
+    assert response.status_code==200
+    body=response.json()
+    assert body['summary']['planned']==5
+    served={h['case'] for h in body['baseline_hits'] if h['served']}
+    assert all(h['served'] for h in body['trial_hits'] if h['case'] in served)
+
+
+def test_retirement_endpoint_validates_quota():
+    assert client.get('/api/v1/retirement?quota=0').status_code==422
+    assert client.get('/api/v1/retirement?quota=61').status_code==422

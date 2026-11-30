@@ -3,7 +3,7 @@ from contextlib import suppress
 import json
 import sys
 
-from .flow import run_search,replay,sample_case
+from .flow import run_search,replay,sample_case,retirement
 from .settings import TITLE,case_records,read_json,source_records
 from .segment_request.contracts import RequestError
 
@@ -16,6 +16,11 @@ def setup():
     batch.add_argument('--cutoff',default=5,type=int)
     batch.add_argument('--ledger')
     batch.set_defaults(action=benchmark)
+    retire=modes.add_parser('retire',help='生成翻译记忆下架清单并整单试删')
+    retire.add_argument('--quota',required=True,type=int,help='本次希望腾退的记忆条数')
+    retire.add_argument('--cutoff',default=5,type=int)
+    retire.add_argument('--ledger')
+    retire.set_defaults(action=plan_retirement)
     for name,action in [('search',preset),('inspect',external)]:
         search=modes.add_parser(name)
         if action is preset:
@@ -34,6 +39,10 @@ def forms(_):
 
 def benchmark(options):
     return replay(case_records(),source_records(options.ledger),cutoff=options.cutoff)
+
+
+def plan_retirement(options):
+    return retirement(case_records(),source_records(options.ledger),options.quota,options.cutoff)
 
 
 def preset(options):

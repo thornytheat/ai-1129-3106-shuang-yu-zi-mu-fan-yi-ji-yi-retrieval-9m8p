@@ -4,7 +4,7 @@ from functools import partial
 from fastapi import APIRouter,Body,FastAPI,HTTPException,Query
 from fastapi.responses import JSONResponse
 
-from .flow import run_search,replay
+from .flow import run_search,replay,retirement
 from .settings import TITLE, ROLE, FORM, SCENARIO, case_records, source_records
 from .segment_request.contracts import RequestError
 from .segment_request.service import FIELD_RULES,describe_request,parse
@@ -59,6 +59,12 @@ def stored_result(key:str,stage:Stage='audit'):
 def benchmark(cutoff:Annotated[int,Query(ge=1,le=30)]=5):
     feed=source_records()
     return replay(case_records(),feed,cutoff)
+
+
+@review_router.get('/retirement')
+def retirement_plan(quota:Annotated[int,Query(ge=1,le=60)],
+                    cutoff:Annotated[int,Query(ge=1,le=30)]=5):
+    return retirement(case_records(),source_records(),quota,cutoff)
 
 
 app.include_router(search_router)

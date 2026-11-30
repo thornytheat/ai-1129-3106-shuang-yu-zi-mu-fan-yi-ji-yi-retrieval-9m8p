@@ -24,6 +24,21 @@ def test_cli_evaluate(capsys):
     assert result['judged']==2
 
 
+def test_cli_retire_lists_and_verifies_trial(capsys):
+    assert main(['retire','--quota','5'])==0
+    result=json.loads(capsys.readouterr().out)
+    assert result['summary']['planned']==5
+    assert len(result['retirement_list'])==5
+    served={h['case'] for h in result['baseline_hits'] if h['served']}
+    assert all(h['served'] for h in result['trial_hits'] if h['case'] in served)
+    assert 'plan_stamp' in result and result['plan_stamp']
+
+
+def test_cli_retire_rejects_bad_quota(capsys):
+    assert main(['retire','--quota','0'])==2
+    assert json.loads(capsys.readouterr().err)['code']=='OPERATION_FAILED'
+
+
 def test_cli_custom_request_does_not_mutate_samples(capsys,tmp_path):
     import submemory.settings as settings
     payload=settings.case_records()[0]['request']; payload['top_k']=1

@@ -18,6 +18,7 @@ docker compose exec -T app python -m submemory.cli search primary
 docker compose exec -T app python -m submemory.cli cases
 docker compose exec -T app python -m submemory.cli search exception
 docker compose exec -T app python -m submemory.cli evaluate --cutoff 5
+docker compose exec -T app python -m submemory.cli retire --quota 5
 ```
 
 ## 输入和复核
@@ -35,3 +36,5 @@ docker compose exec -T app python -m submemory.cli evaluate --cutoff 5
 | `placeholder_protection` | `/api/v1/placeholder_protection` |
 | `subtitle_fit` | `/api/v1/subtitle_fit` |
 | `reuse_journal` | `/api/v1/reuse_journal` |
+
+下架清单走复核入口 `GET /api/v1/retirement?quota=<条数>`：按标识聚合全部修订、逐条试删并整单复核，保证在服样单不落空，详见 [字段及计算](docs/SPEC.md#下架清单与试删)。

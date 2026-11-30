@@ -6,6 +6,7 @@ from .alignment_candidates.service import retrieve
 from .placeholder_protection.service import assess, rejection_summary, review_matrix
 from .subtitle_fit.service import select, text_baseline, shortlist_tradeoffs
 from .reuse_journal.service import trace, evaluate_results
+from .retirement_plan.service import build_plan, trial_search
 from .settings import case_records,source_records
 
 
@@ -57,6 +58,10 @@ def sample_case(key):
         if entry['key']==key:
             return entry
     raise KeyError(key)
+
+
+def retirement(cases, events, quota, cutoff=5):
+    return build_plan(cases, events, quota, cutoff).as_receipt()
 
 
 def sample_run(key):
