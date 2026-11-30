@@ -1,0 +1,58 @@
+[
+  {
+    "key": "primary",
+    "label": "登车提示",
+    "judgments": {
+      "T-19": 3,
+      "T-21": 2
+    },
+    "request": {
+      "text": "boarding platform stand clear",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "language": "zh-CN",
+        "source": "Stand clear of platform {number}.",
+        "speaker": "播报",
+        "duration": 2700,
+        "cps": 8
+      }
+    }
+  },
+  {
+    "key": "secondary",
+    "label": "快速镜头",
+    "judgments": {
+      "T-21": 3
+    },
+    "request": {
+      "text": "boarding platform",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "language": "zh-CN",
+        "source": "Stand clear of platform {number}.",
+        "speaker": "播报",
+        "duration": 1300,
+        "cps": 8
+      }
+    }
+  },
+  {
+    "key": "exception",
+    "label": "未知字段",
+    "judgments": {},
+    "request": {
+      "text": "boarding platform",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "language": "zh-CN",
+        "source": "Stand clear of platform {zone}.",
+        "speaker": "播报",
+        "duration": 2600,
+        "cps": 8
+      }
+    }
+  }
+]

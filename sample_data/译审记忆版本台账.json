@@ -1,0 +1,283 @@
+[
+  {
+    "id": "T-19",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "站台标准播报",
+    "index_text": "platform stand clear boarding announcement",
+    "group": "广播语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "请与 {number} 号站台边缘保持距离。",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 48,
+      "corrections": 2
+    }
+  },
+  {
+    "id": "T-21",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "镜头短版",
+    "index_text": "stand clear platform boarding",
+    "group": "播客项目",
+    "facts": {
+      "source": "Stand clear of the platform {number}.",
+      "translation": "远离{number}站台",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 25,
+      "corrections": 2
+    }
+  },
+  {
+    "id": "T-17",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "无占位符旧译文",
+    "index_text": "stand clear platform boarding",
+    "group": "广播语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "请与站台边缘保持距离。",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 74,
+      "corrections": 0
+    }
+  },
+  {
+    "id": "T-24",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "播音稿初稿",
+    "index_text": "stand clear of platform",
+    "group": "广播语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "小心{number}站台边缘",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "draft",
+      "reviews": 0,
+      "corrections": 0
+    }
+  },
+  {
+    "id": "T-11",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "大湾区成片字幕",
+    "index_text": "stand clear platform boarding",
+    "group": "成片语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "唔好近{number}號月台",
+      "locale": "yue-HK",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 32,
+      "corrections": 0
+    }
+  },
+  {
+    "id": "T-34",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "访谈中转述站台话术",
+    "index_text": "stand clear platform boarding",
+    "group": "访谈语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "他叫我们别往{number}站台边靠",
+      "locale": "zh-CN",
+      "style": "口语",
+      "status": "approved",
+      "reviews": 17,
+      "corrections": 2
+    }
+  },
+  {
+    "id": "T-38",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "站台服务结束",
+    "index_text": "platform closes after departure",
+    "group": "广播语料",
+    "facts": {
+      "source": "Platform {number} closes after departure.",
+      "translation": "{number}站台已停止服务",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 18,
+      "corrections": 1
+    }
+  },
+  {
+    "id": "T-44",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "气象警告",
+    "index_text": "storm warning platform service",
+    "group": "广播语料",
+    "facts": {
+      "source": "Storm warning applies to platform {number}.",
+      "translation": "{number}站台有暴雨预警",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 47,
+      "corrections": 0
+    }
+  },
+  {
+    "id": "T-19",
+    "revision": 2,
+    "published_at": "2026-11-29T13:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "站台标准播报 · 午后修订",
+    "index_text": "platform stand clear boarding announcement",
+    "group": "广播语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "请与 {number} 号站台边缘保持距离。",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 48,
+      "corrections": 2
+    },
+    "future_fixture": true
+  },
+  {
+    "id": "T-19-REVIEW",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "站台标准播报",
+    "index_text": "platform stand clear boarding announcement",
+    "group": "广播语料",
+    "facts": {
+      "source": null,
+      "translation": "请与 {number} 号站台边缘保持距离。",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 48,
+      "corrections": 2
+    }
+  },
+  {
+    "id": "T-19-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "站台标准播报",
+    "index_text": "platform stand clear boarding announcement",
+    "group": "广播语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "请与 {number} 号站台边缘保持距离。",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 48,
+      "corrections": 2
+    }
+  },
+  {
+    "id": "T-19-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "站台标准播报 · 冲突回执",
+    "index_text": "platform stand clear boarding announcement",
+    "group": "广播语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "请与 {number} 号站台边缘保持距离。",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 48,
+      "corrections": 2
+    }
+  },
+  {
+    "id": "T-19",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "站台标准播报",
+    "index_text": "platform stand clear boarding announcement",
+    "group": "广播语料",
+    "facts": {
+      "source": "Stand clear of platform {number}.",
+      "translation": "请与 {number} 号站台边缘保持距离。",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 48,
+      "corrections": 2
+    }
+  },
+  {
+    "id": "T-44",
+    "revision": 1,
+    "published_at": "2026-10-21T09:00:00+08:00",
+    "effective_from": "2026-10-21T09:00:00+08:00",
+    "effective_to": "2026-11-20T08:00:00+08:00",
+    "status": "live",
+    "title": "气象警告 · 初次登记",
+    "index_text": "storm warning platform service",
+    "group": "广播语料",
+    "facts": {
+      "source": "Storm warning applies to platform {number}.",
+      "translation": "{number}站台有暴雨预警",
+      "locale": "zh-CN",
+      "style": "播报",
+      "status": "approved",
+      "reviews": 47,
+      "corrections": 0
+    }
+  }
+]
